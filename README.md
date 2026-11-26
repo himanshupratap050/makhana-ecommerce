@@ -1,122 +1,108 @@
-MakhanaBliss 🌾
+# 🌾 MakhanaBliss
 
-A modern and responsive e-commerce website for premium Makhana (Fox Nuts) products built using HTML, CSS, and JavaScript.
-MakhanaBliss focuses on delivering a clean UI, smooth shopping experience, and powerful frontend functionality without any external framework.
+### Pure. Natural. Powerful.
 
-index.html 
-style.css
-script.js
+MakhanaBliss is a modern and responsive e-commerce storefront for premium Makhana (Fox Nuts), inspired by Bihar's rich Makhana culture.
 
+The project aims to bring traditional healthy snacking into a modern digital shopping experience through a clean interface, product discovery, and essential e-commerce functionalities.
 
-✨ Features
+> 🚧 **Project Status:** Frontend Development – Backend Integration Coming Soon.
 
+## ✨ Features
 
-. 🛒 Add to Cart Functionality
-. 📦 Product Categories & Filtering
-. 💳 Checkout Page with Form Validation
-. 📱 Fully Responsive Design
-. 🎨 Modern UI/UX with Smooth Animations
-. 🧾 Order Confirmation System
-. ⚙️ Admin Dashboard
-. 💵 Cash on Delivery Support
-. 🌿 Premium Branding for Healthy Snacks
+- 🏠 Modern and responsive homepage
+- 🛍️ Product listing and category-based filtering
+- 🛒 Shopping cart with quantity management
+- 💰 Dynamic price and order total calculation
+- 📦 Checkout interface with form validation
+- 💵 Cash on Delivery option
+- 🧾 Order confirmation system
+- ⚙️ Admin dashboard interface
+- 📱 Responsive user interface
+- 🎨 Custom styling and smooth animations
 
+## 🛠️ Tech Stack
 
-🖼️ Pages Included
+**Frontend**
+- HTML5
+- CSS3
+- Vanilla JavaScript
 
+**Additional Technologies**
+- Local Storage
+- Google Fonts
+- DOM Manipulation
 
-. Home Page
-. Products Page
-. Cart Page
-. Checkout Page
-. Order Confirmation Page
-. About Page
-. Admin Dashboard
+## 📂 Project Structure
 
+```text
+makhana-ecommerce/
+│
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── main.js
+│
+├── backend/
+│   └── Coming Soon
+│
+└── README.md
+```
 
-🛠️ Tech Stack
+## 🚀 Getting Started
 
+### 1. Clone the Repository
 
-FRONTEND
+```bash
+git clone https://github.com/himanshupratap050/makhana-ecommerce.git
+```
 
-. HTML5
-. CSS3
-. JavaScript (Vanilla JS)
+### 2. Navigate to the Project
 
-Design
+```bash
+cd makhana-ecommerce
+```
 
-. Google Fonts
-. Responsive Layout
-. Custom Animations
-. Modern Card-Based UI
+### 3. Run the Application
 
-📂 Project Structure
+Open the following file in your browser:
 
-MakhanaBliss/frontend
-│── index.html
-│── style.css
-│── main.js
-MakhanaBliss/backend
-|──
-|──
-|──
+```text
+frontend/index.html
+```
 
+No additional frontend framework or package installation is currently required.
 
-🚀 How to Run
+## 🔮 Upcoming Development
 
-Step 1:- Download or clone this repository
-        git clone https://github.com/your-username/makhanabliss.git
-Step 2:- Open the project folder
-Step 3:- Run index.html in your browser
+The project is currently focused on frontend development.
 
+Planned improvements include:
 
-🧠 Functionalities
+- Backend development and API integration
+- Database integration
+- Secure user authentication
+- Persistent shopping cart and order management
+- Dynamic product management
+- Admin dashboard with real-time data
+- Improved order tracking and management
+- Production deployment
 
+## 🎯 Project Goals
 
-. Cart System
-. Add products to cart
-. Increase/decrease quantity
-. Remove products
-. Dynamic total calculation
-. Checkout System
-. Form validation
-. COD payment method
-. Order summary
-. Delivery details
-. Admin Panel
-. Product management
-. Order tracking
-. Revenue statistics
-. Stock overview
+MakhanaBliss aims to build a digital storefront for a healthy snack brand while exploring the practical implementation of e-commerce workflows and full-stack web development.
 
+## 👨‍💻 Developer
 
-🎯 Learning Outcomes
+**Himanshu Pratap**
 
-This project helped in learning:
+B.Tech Information Technology Student  
+HNBGU | Frontend Development | Startup & Entrepreneurship
 
-. DOM Manipulation
-. Local Storage
-. Responsive Web Design
-. JavaScript Event Handling
-. Frontend Project Structuring
-. Dynamic Rendering using JavaScript
+## 📜 License
 
+This project is currently intended for learning and development purposes.
 
-📸 Preview
+---
 
-Healthy snacks inspired by Bihar’s traditional superfood culture with a modern e-commerce experience.
-
-👨‍💻 Author
-
-Himanshu Pratap
-. B.Tech Student at HNBGU
-. Frontend & JavaScript Developer
-. Passionate about Startups and Web Development
-
-📜 License
-
-This project is open-source and free to use for learning purposes.
-
-⭐ Support
-
-If you like this project, give it a ⭐ on GitHub and share it with others!
+⭐ If you find this project interesting, consider giving it a star!
